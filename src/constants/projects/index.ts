@@ -37,16 +37,23 @@ export const PROJECTS: ProjectType[] = [
     type: 'Research Publication',
   },
   {
-    name: 'What Does V-JEPA See? Sparse Autoencoders Reveal Interpretable Concepts in Video Foundation Models',
-    image: 'images/projects/jepasae/image1.webp',
+    name: 'Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations',
+    image: 'images/projects/jepasae/pipeline_architecture.png',
     date: '2026',
     description:
-      'Developed a label-free interpretability pipeline that trains Top-K Sparse Autoencoders on frozen V-JEPA representations from Ego4D videos, then maps sparse features to real-world concepts using narration mining, enrichment scoring, and Benjamini-Hochberg FDR correction across 141.9M tokens and 88 concepts.',
+      'Self-supervised video encoders produce transferable spatiotemporal representations, but their internal features remain difficult to inspect. ' +
+      "We train a Top-K sparse autoencoder (SAE) on frozen V-JEPA 2 token representations from 5,000 balanced clips sampled from Ego4D's Object State Change Classification benchmark. " +
+      'We evaluate the resulting sparse codes using linear probes and PNR-grounded qualitative analyses. ' +
+      'SAE t32 achieves 0.751 AUROC and 0.682 balanced accuracy on one video-disjoint validation split, compared with 0.702 and 0.654 for the corresponding dense representation. ' +
+      'Each token activates 32 of 16,384 latents, while 7.1% of latents fire at least once per clip on average. ' +
+      'Among the ten highest positive PNR-window-contrast latents, five receive tentative recurring visual descriptions from five reviewed clips each, including hand-held object repositioning and hand-applied force. ' +
+      'Peak-activation timing is only weakly associated with PNR location (max |ρ| = 0.15). ' +
+      'These results suggest that sparse decomposition can preserve linearly decodable state-change information while surfacing candidate hand–object features for further auditing.',
     links: [
-      {
-        name: 'Slides',
-        link: 'https://docs.google.com/presentation/d/1RyIFJ2ADLm7qGLW2ivULAk10faA5i9ATF8TOIIU1QTw/edit?usp=sharing',
-      },
+      // {
+      //   name: 'Slides',
+      //   link: 'https://docs.google.com/presentation/d/1RyIFJ2ADLm7qGLW2ivULAk10faA5i9ATF8TOIIU1QTw/edit?usp=sharing',
+      // },
     ],
     skills: [SKILLS.ML, SKILLS.CV, SKILLS.Python, SKILLS.Pytorch],
     type: 'Project',
