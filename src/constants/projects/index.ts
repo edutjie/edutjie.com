@@ -50,6 +50,10 @@ export const PROJECTS: ProjectType[] = [
       'Peak-activation timing is only weakly associated with PNR location (max |ρ| = 0.15). ' +
       'These results suggest that sparse decomposition can preserve linearly decodable state-change information while surfacing candidate hand–object features for further auditing.',
     links: [
+      {
+        name: 'Preprint',
+        link: 'https://arxiv.org/abs/2611.41299',
+      },
       // {
       //   name: 'Slides',
       //   link: 'https://docs.google.com/presentation/d/1RyIFJ2ADLm7qGLW2ivULAk10faA5i9ATF8TOIIU1QTw/edit?usp=sharing',
