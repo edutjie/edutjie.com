@@ -1,0 +1,322 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{xcolor}
+\definecolor{softblue}{RGB}{20, 100, 200}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=softblue,
+    filecolor=magenta,
+    urlcolor=softblue,
+}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[lining]{ebgaramond}
+\usepackage[T1]{fontenc}
+\usepackage{CJKutf8}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-10pt}\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{0pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{0pt}\item
+    \begin{tabularx}{\linewidth}[t]{>{\raggedright\arraybackslash}Xr@{}}
+      \textbf{#1} & #2 \\
+      \textbf{\small#3} & \textit{\small #4} \\
+    \end{tabularx}\vspace{0pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xr@{}}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabularx}\vspace{0pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xr@{}}
+      \small#1 & #2 \\
+    \end{tabularx}\vspace{0pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{0pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.1in, label={}, itemsep=3pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\begin{document}
+\begin{CJK*}{UTF8}{gbsn}
+
+	%----------HEADING----------
+	\begin{center}
+		\textbf{\huge \MakeUppercase{Eduardus Tjitrahardja} (徐和平)} \\ \vspace{1pt}
+		\small (+86) 18801172162 $|$ (+62) 89635464305 $|$ \href{mailto:edutjitrahardja@gmail.com}{edutjitrahardja@gmail.com} $|$
+		\href{https://www.edutjie.net/}{edutjie.net} $|$
+		\href{https://github.com/edutjie}{github.com/edutjie} $|$
+		\href{https://www.linkedin.com/in/edutjie/}{linkedin.com/in/edutjie}
+	\end{center}
+
+\section{教育背景}
+\resumeSubHeadingListStart
+\resumeSubheading{清华大学（Tsinghua University）}{北京，中国}{计算机科学与技术硕士（高级计算方向）}{2025年9月 -- 2027年7月（预计）}
+\resumeItemListStart
+\resumeItem{GPA 3.7/4.0。\textbf{中国政府全额奖学金}获得者。导师：Prof. Yuanchun Shi（史元春）、Prof. Yuntao Wang（王运涛）。}
+\resumeItem{硕士学位论文选题：\textbf{\href{https://drive.google.com/file/d/1wWERqYzTyNsGhmLe_hpsA1e-OddM_Vke/view?usp=sharing}{Proactive Query Generation via Egocentric Video Streaming}}。}
+\resumeItemListEnd
+\resumeSubheading{印度尼西亚大学（Universitas Indonesia）}{德波，印度尼西亚}{计算机科学学士（优等毕业 / cum laude）}{2021年9月 -- 2025年1月}
+\resumeItemListStart
+\resumeItem{GPA 3.88/4.00。本科毕业论文：\textbf{\href{https://ceur-ws.org/Vol-4020/Paper_ID_7.pdf}{``FrOG: Framework of Open GraphRAG''}}，发表于 LLM-TEXT2KG @ ESWC 2025。}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{科研与工程经历}
+\resumeSubHeadingListStart
+  \resumeSubheading{清华大学（Tsinghua University）}{北京，中国}{科研助理，普适计算教育部重点实验室（Key Laboratory of Pervasive Computing）}{2025年9月 -- 至今}
+    \resumeItemListStart
+      \resumeItem{主导\textbf{主动式多模态 AI 助手}研究项目，基于第一视角多模态观测预测用户需求，生成具备上下文感知能力、个性化且及时的\textbf{主动推荐}。}
+      \resumeItem{共同撰写 \href{https://ego-introspect.github.io/}{\textbf{EgoIntrospect}}（面向以用户为中心的内在状态推理的多模态第一视角数据集与基准，包含来自 \textbf{60 名参与者的 180+ 小时录制数据}）；主导\textbf{主动请求推荐（Proactive Request Recommendations）}任务，并构建了面向 \textbf{21 个多模态大模型（MLLMs）、覆盖 6 项推理任务}的端到端评测代码库。}
+      \resumeItem{\textbf{研究方向：}多模态学习、以人为中心的 AI（Human-Centered AI）、多模态大语言模型（MLLMs）、第一视角 AI（Egocentric AI）。}
+    \resumeItemListEnd
+
+  \resumeSubheading{VITURE}{北京，中国}{人机交互与 AI 研究实习生（Human-AI Research Intern）}{2026年7月 -- 2026年9月}
+    \resumeItemListStart
+      \resumeItem{为 \textbf{\href{https://www.viture.com/helix}{VITURE x NVIDIA Helix AI 眼镜}}构建并部署了\textbf{实时主动式 AI 引导智能体系统}，无需用户显式输入即可提供持续、上下文感知的物理操作步骤引导与语音纠错反馈。}
+      \resumeItem{设计了 \textbf{VLM 评测框架}，系统评估视觉参考帧与文本指令对 \textbf{3 个视觉语言模型（VLMs）}流程理解与步骤验证能力的影响。}
+      \resumeItem{构建了包含 \textbf{1,767 帧标注图像}的内部目标检测数据集，用于训练主动引导系统中面向物理目标理解的 \textbf{YOLO 检测器}；采用 \textbf{OpenVINO INT8 推理}完成部署，在 \textbf{Intel CPU 上实现约 20 ms/帧}的推理速度。}
+    \resumeItemListEnd
+
+  \resumeSubheading{Maknadata}{雅加达，印度尼西亚}
+    {AI 工程师实习生}{2025年1月 -- 2025年4月}
+    \resumeItemListStart
+      \resumeItem{直接与 \textbf{CEO} 合作推进\textbf{印度尼西亚刑事羁押研究（Criminal Detention Studies in Indonesia）}项目，开发 AI 驱动的解决方案以优化法律文档分析及囚犯--狱警访谈工作流。}
+      \resumeItem{开发了面向非结构化多页法律 PDF 的\textbf{基于 LLM 的信息抽取系统}、\textbf{自动化访谈笔录生成系统}，以及集成关系型数据库的\textbf{检索增强生成（RAG）问答机器人}，显著提升信息检索效率。}
+    \resumeItemListEnd
+
+  \resumeSubheading{Media Kernels Indonesia}{雅加达，印度尼西亚}
+    {AI 工程师实习生}{2024年9月 -- 2024年12月}
+    \resumeItemListStart
+      \resumeItem{直接与 \textbf{CTO} 合作，研究并原型化面向异构数据源（社交媒体、新闻与法律文档）的\textbf{检索增强生成（RAG）}方案；实验验证\textbf{混合检索（Hybrid Search）}、\textbf{早期与晚期分块（Early/Late Chunking）}及\textbf{向量数据库}以提升检索效果。}
+    \resumeItemListEnd
+  
+  \resumeSubheading{Traveloka}{坦格朗，印度尼西亚}
+    {后端工程师实习生}{2024年2月 -- 2024年6月}
+    \resumeItemListStart
+      \resumeItem{加入 \textbf{Flight Supply} 工程团队，负责开发与优化航空库存管理及机票预订核心后端服务。}
+      \resumeItem{通过后端性能与可靠性优化，将\textbf{预订系统成功率提升约 4\%}、头部 3 家航司的\textbf{选座可用率提升约 10\%}，并将 \textbf{Memcache 命中率提升约 15\%}。}
+    \resumeItemListEnd
+
+
+  \item[]
+    \small{\textbf{早期经历：}
+    \textbf{Sabilamall}（软件工程师实习生，2023年6月--9月）；
+    \textbf{Xeratic}（数据运维工程师实习生，2022年9月--11月）。}
+
+\resumeSubHeadingListEnd
+
+\section{发表论文}
+\resumeSubHeadingListStart
+
+% --- Main Research Publications ---
+
+\resumeProjectHeading
+  {\textbf{\href{https://arxiv.org/abs/2605.17262}{EgoIntrospect: An Egocentric Dataset and Benchmark for User-Centric Internal State Reasoning}}}{预印本, 2026}
+  \resumeItemListStart
+    \resumeItem{Zeyu Wang\textsuperscript{*}, Chang Liu\textsuperscript{*}, \textbf{Eduardus Tjitrahardja}, et al. \textit{arXiv 预印本；CVPR 2027 在审}。\href{https://arxiv.org/abs/2605.17262}{[Paper]} \href{https://ego-introspect.github.io/}{[Project]}}
+    \resumeItem{提出面向以用户为中心的内在状态推理的\textbf{多模态第一视角基准}，涵盖\textbf{情感体验、交互意图与认知记忆}三个维度；主导 \textbf{Task 2.2: 主动请求推荐（Proactive Request Recommendations）}，并开发了基础 \textbf{MLLM 评测代码库}。}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{ShiftMind: Shared Workforce Memory and Agentic Analysis on Smart Glasses}}{UbiComp/ISWC-W, 2026}
+  \resumeItemListStart
+    \resumeItem{Jose M. D. Mancilla\textsuperscript{*}, \textbf{Eduardus Tjitrahardja}\textsuperscript{*}, Yuntao Wang. \textit{WearAgent Workshop @ UbiComp/ISWC 2026}。\textsuperscript{*}共同第一作者。\href{https://www.youtube.com/watch?v=zaEACnPiLCE}{[Demo]} \href{https://wearagent.github.io/\#accepted-papers}{[Workshop]} \href{https://github.com/edutjie/ShiftMind}{[GitHub]}}
+    \resumeItem{在 \textbf{Rokid AR 眼镜}上开发了\textbf{主动式共享记忆系统}，通过人脸识别自动浮现与客户身份关联的记忆、在员工之间同步累积记忆，并通过\textbf{支持工具调用的 AI 智能体}实现上下文检索与分析。}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{\href{https://aclanthology.org/2025.bea-1.97/}{Tutor Identity Classification using DiReC, a Two-Stage Disentangled Contrastive Representation}}}{BEA-W, 2025}
+  \resumeItemListStart
+    \resumeItem{\textbf{Eduardus Tjitrahardja}, Ikhlasul Akmal Hanif. \textit{BEA Workshop @ ACL 2025}。\href{https://aclanthology.org/2025.bea-1.97/}{[Paper]} \href{https://github.com/edutjie/DiReC}{[GitHub]}}
+    \resumeItem{在 BEA 2025 Shared Task 中以 \textbf{0.9172 macro-F1} 获得\textbf{总排名第 3 名}；提出两阶段框架 \textbf{DiReC}，结合\textbf{解耦表征学习}与\textbf{有监督对比学习}，实现语义内容与风格特征的有效分离。}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{\href{https://ceur-ws.org/Vol-4020/Paper_ID_7.pdf}{FrOG: Framework of Open GraphRAG}}}{ESWC-W, 2025}
+  \resumeItemListStart
+    \resumeItem{Jaycent G. Ongris\textsuperscript{*}, \textbf{Eduardus Tjitrahardja}\textsuperscript{*}, Fariz Darari, Fajar J. Ekaputra. \textit{LLM-TEXT2KG Workshop @ ESWC 2025}。\textsuperscript{*}共同第一作者。\href{https://ceur-ws.org/Vol-4020/Paper_ID_7.pdf}{[Paper]} \href{https://github.com/Framework-of-Open-GraphRAG/FROG}{[GitHub]}}
+    \resumeItem{提出开源 \textbf{GraphRAG 框架}，融合 \textbf{LLM 与知识图谱}用于知识问答，利用 \textbf{LLM 生成 SPARQL 查询}、实体链接与本体检索，支持 \textbf{Wikidata、DBpedia 及本地知识图谱}。}
+  \resumeItemListEnd
+
+% --- Additional Publications ---
+
+\resumeProjectHeading
+  {\textbf{\href{https://aclanthology.org/2025.semeval-1.279/}{Evaluating State-of-the-Art Encoders for Multi-Label Emotion Detection}}}{SemEval-W, 2025}
+  \resumeItemListStart
+    \resumeItem{Ikhlasul A. Hanif, Eryawan P. Yulianrifat, Jaycent G. Ongris, \textbf{Eduardus Tjitrahardja}, et al. \textit{SemEval Workshop @ ACL 2025}。\href{https://aclanthology.org/2025.semeval-1.279/}{[Paper]}}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{\href{https://ieeexplore.ieee.org/document/10963661}{Towards an Open NLI LLM-based System for KGs: A Case Study of Wikidata}}}{ISRITI, 2024}
+  \resumeItemListStart
+    \resumeItem{Jaycent G. Ongris, \textbf{Eduardus Tjitrahardja}, Fariz Darari, Fajar J. Ekaputra. \textit{ISRITI 2024 (IEEE Proceedings)}。\href{https://ieeexplore.ieee.org/document/10963661}{[Paper]} 开发了基于 \textbf{SPARQL 生成}的\textbf{大语言模型知识图谱自然语言问答接口}，作为 FrOG 的前期研究。}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{\href{https://jiki.cs.ui.ac.id/index.php/jiki/article/view/1426}{Automated Assignment of Community Reports With Early Fusion Multimodal Transformer}}}{JIKI, 2026}
+  \resumeItemListStart
+    \resumeItem{Ikhlasul A. Hanif, \textbf{Eduardus Tjitrahardja}, Rahmat B. Naufal, Laksmita R. \textit{Jurnal Ilmu Komputer dan Informasi, 2026}。\href{https://doi.org/10.21609/jiki.v19i1.1426}{[Paper]}}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{\href{https://buletingemastik.id/index.php/bg/article/view/202404.009}{Helmet Detection on Motorcycle Riders in Indonesia Using Deformable DETR}}}{Buletin GEMASTIK, 2024}
+  \resumeItemListStart
+    \resumeItem{\textbf{Eduardus Tjitrahardja}, Ikhlasul Akmal Hanif, Rahmat Bryan Naufal, Laksmita Rahadianti. \textit{Buletin GEMASTIK, 2024}。\href{https://buletingemastik.id/index.php/bg/article/view/202404.009}{[Paper]}}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{精选项目}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+  {\textbf{EgoPulse: Proactive Recommendation Agentic System for Continuous In-the-Wild Egocentric Video}}{开发中}
+  \resumeItemListStart
+    \resumeItem{开发\textbf{主动式 AI 推荐智能体框架}，基于连续自然场景的第一视角观测预测用户需求，生成\textbf{上下文感知、基于记忆且个性化的推荐}，并根据不断演化的上下文与用户反馈动态决策\textbf{何时发起、维持或撤回推荐}。}
+
+    \resumeItem{设计\textbf{用户反馈模拟智能体}，对真实佩戴者画像与偏好进行建模，用于评估主动推荐质量并提供反馈信号，驱动智能体持续迭代优化。}
+
+    \resumeItem{构建面向自然第一视角场景的主动推荐智能体\textbf{离线评测基准框架}，综合评估\textbf{推荐相关性与干预时机}。}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations}}{2026年7月}
+  \resumeItemListStart
+    \resumeItem{在 5,000 段 Ego4D 视频片段的冻结 \textbf{V-JEPA 2} 特征上训练 \textbf{Top-K 稀疏自编码器（SAE）}，并分析标注状态变化起始点附近的稀疏激活模式。在视频不重叠验证集上，目标状态变化分类线性探针取得 \textbf{0.751 AUROC}，优于稠密特征的 0.702。\href{https://arxiv.org/abs/2611.41299}{[Paper]}}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{MyoPong: Goal-Conditioned Synergistic Action and Latent Exploration for Musculoskeletal Table Tennis Control with Training-Free High-Level Policy}}{2025年12月}
+  \resumeItemListStart
+    \resumeItem{开发面向多达 \textbf{210 块肌肉}的肌骨系统乒乓球控制的\textbf{分层强化学习框架}，结合\textbf{基于物理的高层规划器}、\textbf{目标条件 PPO 策略}及基于肌肉协同的动作表征。}
+
+    \resumeItem{通过\textbf{肌肉协同提取}与\textbf{基于 Lattice 的潜空间探索}，在 \textbf{MyoChallenge Phase 1} 任务上达到 \textbf{94\% 成功率}（基线 PPO 为 \textbf{0\%}）。\href{https://myopong.github.io/}{[Project]} \href{https://github.com/alfonsusrr/MyoPong}{[GitHub]}}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+
+\section{技术领导与志愿经历}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {清华大学未来机器人兴趣团队（FuRoC）— THMOS 足球机器人队}{北京，中国}
+  {步态组成员（Gait Team Member）}{2026年10月 -- 至今}
+  \resumeItemListStart
+    \resumeItem{构建面向 LAFAN1 数据（BVH 转 SMPL-X，再经 GMR 或 UMR）及足球视频（GVHMR 动作估计后接 UMR）的 \textbf{K1 动作重定向流水线}。}
+
+    \resumeItem{在 Booster mjlab 中基于 UMR 参考轨迹训练\textbf{动作追踪策略}，并在\textbf{实体 Booster K1 机器人}上完成部署测试；目前正为 K1 开发并训练定制\textbf{足球传球步态}。}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {RISTEK FASILKOM UI}{德波，印度尼西亚}
+  {数据科学与分析负责人（2024--25）；Web 开发负责人（2023--24）}{2023年1月 -- 2025年1月}
+  \resumeItemListStart
+    \resumeItem{领导并指导\textbf{数据科学与分析}及 \textbf{Web 开发}技术团队，统筹内部与面向客户的项目交付，并指导成员的技术成长。}
+
+    \resumeItem{获评 \href{https://drive.google.com/file/d/1pP1CsDuR71Rs0owoqqicpCiUmuYeMwdL/view}{2023年 Q1（Web 开发）} 与 \href{https://drive.google.com/file/d/1JvAupLQcdfikTIEoBEY6xJRka4_q4eNk/view}{2024年 Q2（数据科学与分析）} \textbf{最佳负责人（Best Lead）}。}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {COMPFEST}{德波，印度尼西亚}
+  {数据科学学院导师（Data Science Academy Mentor）}{2024年8月，2025年8月}
+  \resumeItemListStart
+    \resumeItem{于 \textbf{2024 年及 2025 年}担任数据科学学院导师，指导学生团队的数据科学方法论、工程最佳实践及结营项目。}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+\section{荣誉奖项与教学经历}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+  {\textbf{印度尼西亚国家 AI 队教练} $|$ 国际人工智能奥林匹克竞赛（IOAI）}{2025}
+  \resumeItemListStart
+    \resumeItem{指导 \textbf{4 名印度尼西亚国家队选手}备战机器学习、自然语言处理与计算机视觉，助力印尼首次亮相 IOAI；\textbf{全部 4 名选手均获奖牌（3 银 1 铜）}。}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{数据挖掘金牌} $|$ GEMASTIK XVII（250+ 支队伍，印度尼西亚教育部主办）}{2024}
+  \resumeItemListStart
+    \resumeItem{共同开发了用于社区报告分类的\href{https://jiki.cs.ui.ac.id/index.php/jiki/article/view/1426}{\textbf{早期融合多模态 Transformer}}；在决赛中应用\textbf{代价敏感学习与集成方法}完成学费等级分类任务。}
+  \resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{大数据挑战赛银牌} $|$ Satria Data（400+ 支队伍，印度尼西亚教育部主办）}{2024}
+  \resumeItemListStart
+    \resumeItem{利用\href{https://drive.google.com/file/d/1V0vUd1qH7-YPac044EeQka8AK3ei8407/view}{\textbf{词汇变异网络、立场分类与文明度分析}}对 X 平台上的印度尼西亚总统选举舆论进行深入分析。}
+  \resumeItemListEnd
+
+\item[]
+  \small{\textbf{其他竞赛荣誉（2 金 3 银）：}
+  \textbf{金牌} -- Data Slayer (2024)、Airnology 2.0 (2023)；
+  \textbf{银牌} -- Intelligo NLP (2023)、JOINTS (2023)、Pekan RISTEK Datathon (2022)；
+  \textbf{决赛入围} -- GEMASTIK XVI (2023)；
+  \textbf{半决赛前十} -- Satria Data (2023)。}
+
+\resumeSubHeadingListEnd
+
+
+\section{专业技能与语言}
+\begin{itemize}[leftmargin=0.1in, label={}, itemsep=1pt, parsep=0pt]
+\small
+  \item \textbf{编程语言：}Python, C++, SQL, Go, TypeScript, Java
+  \item \textbf{机器学习与人工智能：}PyTorch, TensorFlow, Hugging Face, Computer Vision, NLP, Multimodal LLMs, Reinforcement Learning
+  \item \textbf{大模型与智能体系统：}PEFT, LoRA/QLoRA, LLM/VLM Inference, LangChain, LangGraph, RAG, Weaviate, Milvus
+  \item \textbf{软件工程与基础设施：}FastAPI, JS/TS Frameworks, Redis, Docker, Linux, AWS, SQL/NoSQL Databases
+  \item \textbf{语言能力：}印度尼西亚语（母语）、英语（雅思 7.5）、中文（HSK 4）
+\end{itemize}
+
+
+\end{CJK*}
+\end{document}
